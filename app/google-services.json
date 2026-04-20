@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1003503050850",
+    "project_id": "matrixmind-27952",
+    "storage_bucket": "matrixmind-27952.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003503050850:android:7c7fdd033ea5ab19b0713b",
+        "android_client_info": {
+          "package_name": "com.example.matrixmind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1003503050850-74bco1eha31bo2fmp0lh67u8i0q9dvvd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.matrixmind",
+            "certificate_hash": "a82063e44bc3ee35b22513795edc50e99d076d75"
+          }
+        },
+        {
+          "client_id": "1003503050850-cp0uuhrdro4s4dvjbuaafit9o5h00daa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD8Vk9Sqgd19dkr_DTRwoq8015LuUSZzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1003503050850-cp0uuhrdro4s4dvjbuaafit9o5h00daa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

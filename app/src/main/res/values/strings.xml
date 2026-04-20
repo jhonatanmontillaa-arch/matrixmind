@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Matrix Mind</string>
+    <string name="splash_subtitle">Entrena tu mente con color y lógica</string>
+    <string name="btn_play">Jugar ahora</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="already_have_account">¿Ya tienes cuenta?</string>
+    <string name="crow_logo_desc">Mascota cuervo de Matrix Mind</string>
+
+    <!-- Registro -->
+    <string name="register_title">Crea tu cuenta</string>
+    <string name="register_subtitle">Empieza a entrenar tu mente</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirm_password">Confirmar contraseña</string>
+    <string name="btn_register">Crear cuenta</string>
+
+    <!-- Login -->
+    <string name="login_title">Bienvenido de vuelta</string>
+    <string name="login_subtitle">Continúa entrenando tu mente</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="no_account">¿No tienes cuenta? </string>
+</resources>

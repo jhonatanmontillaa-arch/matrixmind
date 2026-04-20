@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Fondos -->
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_surface">#1A1A30</color>
+    <color name="bg_card">#2A2A45</color>
+
+    <!-- Texto -->
+    <color name="text_primary">#E8E0FF</color>
+    <color name="text_secondary">#8880AA</color>
+    <color name="text_hint">#5A5580</color>
+
+    <!-- Acento principal (púrpura) -->
+    <color name="purple_primary">#9B8FD4</color>
+    <color name="purple_light">#C4BBFF</color>
+    <color name="purple_dark">#534AB7</color>
+    <color name="purple_border">#3A3660</color>
+
+    <!-- Botón principal (verde) -->
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+    <color name="green_light">#81C784</color>
+
+    <!-- Divisores y bordes -->
+    <color name="divider">#2A2A45</color>
+    <color name="border_subtle">#1E1E35</color>
+
+    <!-- Estados / feedback -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#E24B4A</color>
+    <color name="warning">#EF9F27</color>
+    <color name="info">#378ADD</color>
+
+    <!-- Colores del juego (para las matrices de colores) -->
+    <color name="game_red">#E24B4A</color>
+    <color name="game_blue">#378ADD</color>
+    <color name="game_green">#4CAF50</color>
+    <color name="game_yellow">#EF9F27</color>
+    <color name="game_purple">#9B8FD4</color>
+    <color name="game_cyan">#1D9E75</color>
+    <color name="game_orange">#D85A30</color>
+    <color name="game_pink">#D4537E</color>
+
+</resources>
